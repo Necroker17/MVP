@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Kit | Medvetpráctica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        darkBg: '#0f172a',
+                        cardBg: '#1e293b',
+                        brandPink: '#d946ef',
+                        brandPurple: '#8b5cf6',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            -webkit-font-smoothing: antialiased;
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #d946ef, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-gradient-brand {
+            background: linear-gradient(to right, #d946ef, #8b5cf6);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .progress-bar-fill {
+            background: linear-gradient(90deg, #d946ef 0%, #8b5cf6 100%);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brandPurple selection:text-white">
+
+    <!-- Hero Section -->
+    <header class="relative pt-20 pb-16 px-6 sm:px-12 lg:px-24 text-center overflow-hidden">
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full max-w-4xl opacity-20 pointer-events-none">
+            <div class="absolute top-[-10%] left-[-10%] w-96 h-96 bg-brandPink rounded-full mix-blend-multiply filter blur-[128px]"></div>
+            <div class="absolute top-[20%] right-[-10%] w-96 h-96 bg-brandPurple rounded-full mix-blend-multiply filter blur-[128px]"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto">
+            <div class="inline-flex items-center justify-center p-3 bg-cardBg rounded-2xl mb-6 shadow-xl border border-white/10">
+                <i class="fa-solid fa-stethoscope text-3xl text-brandPink mr-3"></i>
+                <h2 class="text-2xl font-bold tracking-tight">@medvetpractica</h2>
+            </div>
+            <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight mb-6">
+                La valla publicitaria digital más potente del <span class="text-gradient">sector veterinario</span> en LATAM.
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto">
+                Conectamos tu marca directamente con los que toman decisiones, estudiantes, profesionales y dueños de clínicas. No somos una cuenta más, Somos el punto de encuentro del sector.
+            </p>
+        </div>
+    </header>
+
+    <!-- Core Metrics Section -->
+    <section class="py-12 px-6 sm:px-12 lg:px-24 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Metric 1 -->
+            <div class="glass-card rounded-3xl p-8 text-center transform hover:-translate-y-2 transition duration-300">
+                <div class="w-14 h-14 mx-auto bg-brandPink/20 rounded-full flex items-center justify-center mb-4 text-brandPink">
+                    <i class="fa-solid fa-users text-2xl"></i>
+                </div>
+                <h3 class="text-4xl font-black mb-2">156.5K+</h3>
+                <p class="text-slate-400 font-medium uppercase tracking-wider text-sm">Colegas Conectados</p>
+                <p class="text-emerald-400 text-xs mt-2 font-semibold"><i class="fa-solid fa-arrow-trend-up mr-1"></i>+8,100 este mes</p>
+            </div>
+            <!-- Metric 2 -->
+            <div class="glass-card rounded-3xl p-8 text-center transform hover:-translate-y-2 transition duration-300 relative overflow-hidden">
+                <div class="absolute inset-0 border-2 border-brandPurple rounded-3xl opacity-50"></div>
+                <div class="w-14 h-14 mx-auto bg-brandPurple/20 rounded-full flex items-center justify-center mb-4 text-brandPurple">
+                    <i class="fa-solid fa-eye text-2xl"></i>
+                </div>
+                <h3 class="text-4xl font-black mb-2 text-gradient">42.9M</h3>
+                <p class="text-slate-400 font-medium uppercase tracking-wider text-sm">Visualizaciones (30 días)</p>
+                <p class="text-slate-300 text-xs mt-2 font-semibold bg-white/5 py-1 px-3 rounded-full inline-block">Alcance Masivo</p>
+            </div>
+            <!-- Metric 3 -->
+            <div class="glass-card rounded-3xl p-8 text-center transform hover:-translate-y-2 transition duration-300">
+                <div class="w-14 h-14 mx-auto bg-brandPink/20 rounded-full flex items-center justify-center mb-4 text-brandPink">
+                    <i class="fa-solid fa-heart-pulse text-2xl"></i>
+                </div>
+                <h3 class="text-4xl font-black mb-2">1.6M</h3>
+                <p class="text-slate-400 font-medium uppercase tracking-wider text-sm">Interacciones</p>
+                <p class="text-slate-300 text-xs mt-2 font-semibold">Likes, Guardados y Compartidos</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Audience Demographics -->
+    <section class="py-16 px-6 sm:px-12 lg:px-24 bg-cardBg/50 border-y border-white/5">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-12">Radiografía de tu <span class="text-gradient">Futuro Cliente</span></h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Geografía -->
+                <div class="glass-card p-8 rounded-3xl">
+                    <h3 class="text-xl font-semibold mb-6 flex items-center"><i class="fa-solid fa-earth-americas text-brandPurple mr-3"></i> Top Países</h3>
+                    
+                    <div class="space-y-5">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1"><span>🇲🇽 México</span><span class="font-bold">22.2%</span></div>
+                            <div class="w-full bg-slate-700 rounded-full h-2"><div class="progress-bar-fill h-2" style="width: 22.2%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1"><span>🇨🇴 Colombia</span><span class="font-bold">12.8%</span></div>
+                            <div class="w-full bg-slate-700 rounded-full h-2"><div class="progress-bar-fill h-2" style="width: 12.8%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1"><span>🇨🇱 Chile</span><span class="font-bold">9.3%</span></div>
+                            <div class="w-full bg-slate-700 rounded-full h-2"><div class="progress-bar-fill h-2" style="width: 9.3%"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1"><span>🇦🇷 Argentina</span><span class="font-bold">8.9%</span></div>
+                            <div class="w-full bg-slate-700 rounded-full h-2"><div class="progress-bar-fill h-2" style="width: 8.9%"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Edad y Género -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="glass-card p-6 rounded-3xl flex flex-col justify-center items-center text-center">
+                        <i class="fa-solid fa-venus text-4xl text-brandPink mb-4"></i>
+                        <h4 class="text-3xl font-bold mb-1">64.4%</h4>
+                        <p class="text-slate-400 text-sm">Público Femenino</p>
+                        <p class="text-xs text-slate-500 mt-2">El segmento de mayor liderazgo en la clínica de pequeñas especies.</p>
+                    </div>
+                    <div class="glass-card p-6 rounded-3xl flex flex-col justify-center items-center text-center">
+                        <i class="fa-solid fa-user-doctor text-4xl text-brandPurple mb-4"></i>
+                        <h4 class="text-3xl font-bold mb-1">65.4%</h4>
+                        <p class="text-slate-400 text-sm">Tienen entre 18 y 34 años</p>
+                        <p class="text-xs text-slate-500 mt-2">Estudiantes avanzados y médicos dueños de sus primeras clínicas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Virality Banner -->
+            <div class="mt-12 bg-gradient-to-r from-brandPink/20 to-brandPurple/20 border border-brandPurple/30 rounded-3xl p-8 flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-2/3 mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">El Algoritmo nos ama. <span class="text-brandPink">Y a ti también lo hará.</span></h3>
+                    <p class="text-slate-300">El <strong>60.2%</strong> de nuestras visualizaciones provienen de <strong>no seguidores</strong>. Pautar con nosotros significa salir de tu propia base de datos y ser descubierto por miles de prospectos nuevos diariamente.</p>
+                </div>
+                <div class="md:w-1/3 text-center">
+                    <div class="inline-block bg-cardBg px-6 py-4 rounded-2xl shadow-lg border border-white/10">
+                        <span class="block text-3xl font-black text-gradient">25 Millones</span>
+                        <span class="text-xs text-slate-400 uppercase tracking-wide">De vistas de No Seguidores</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing / Packages Section -->
+    <section class="py-16 px-6 sm:px-12 lg:px-24 max-w-6xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold mb-4">Nuestros Planes de <span class="text-gradient">Inversión Mensual</span></h2>
+            <p class="text-slate-400 max-w-2xl mx-auto">Transformamos tus manuales técnicos y lanzamientos en contenido de alto impacto visual y retención absoluta.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            
+            <!-- Plan 1 -->
+            <div class="glass-card rounded-3xl p-8 border border-white/10 flex flex-col relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-full h-1 bg-slate-600 group-hover:bg-brandPink transition-colors duration-300"></div>
+                <h3 class="text-2xl font-bold mb-2">Plan Visibilidad Core</h3>
+                <p class="text-sm text-slate-400 mb-6 h-10">El CPM más competitivo del sector. Tú pones el arte, nosotros ponemos los ojos.</p>
+                <div class="mb-6">
+                    <span class="text-4xl font-black">$250</span>
+                    <span class="text-slate-400"> USD / mes</span>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-start"><i class="fa-solid fa-check text-brandPink mt-1 mr-3"></i> <span class="text-slate-300">Distribución de <strong>4 Carruseles</strong></span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-check text-brandPink mt-1 mr-3"></i> <span class="text-slate-300">Distribución de <strong>2 Reels</strong></span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-info-circle text-slate-500 mt-1 mr-3"></i> <span class="text-slate-400 text-sm">La marca entrega artes y videos listos para publicar.</span></li>
+                </ul>
+            </div>
+
+            <!-- Plan 2 (Destacado) -->
+            <div class="glass-card rounded-3xl p-8 border-2 border-brandPurple relative flex flex-col transform md:-translate-y-4 shadow-2xl shadow-brandPurple/20">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 bg-brandPurple text-white text-xs font-bold px-4 py-1 rounded-b-lg uppercase tracking-wider">
+                    Socio Estratégico
+                </div>
+                <h3 class="text-2xl font-bold mb-2 mt-4 text-gradient">Plan Llave en Mano</h3>
+                <p class="text-sm text-slate-400 mb-6 h-10">Traducimos la ciencia de tu producto al lenguaje de las redes sociales.</p>
+                <div class="mb-6">
+                    <span class="text-4xl font-black">$650</span>
+                    <span class="text-slate-400"> USD / mes</span>
+                </div>
+                <ul class="space-y-3 mb-8 flex-grow">
+                    <li class="flex items-start"><i class="fa-solid fa-check text-brandPurple mt-1 mr-3"></i> <span class="text-slate-300">Distribución de <strong>4 Carruseles y 2 Reels</strong></span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-pen-nib text-brandPurple mt-1 mr-3"></i> <span class="text-slate-300"><strong>Dirección Creativa y Copywriting</strong> clínico adaptado.</span></li>
+                    <li class="flex items-start"><i class="fa-solid fa-wand-magic-sparkles text-brandPurple mt-1 mr-3"></i> <span class="text-slate-300"><strong>Diseño Gráfico y Edición</strong> de alto impacto.</span></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Add-on -->
+        <div class="mt-8 max-w-4xl mx-auto glass-card rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between border border-white/5">
+            <div class="flex items-center mb-4 sm:mb-0">
+                <i class="fa-solid fa-bolt text-yellow-400 text-2xl mr-4"></i>
+                <div>
+                    <h4 class="font-bold">Impacto Relámpago (A la carta)</h4>
+                    <p class="text-sm text-slate-400">Historia Patrocinada (24h) con enlace. Ideal para Eventos Offline y Online.</p>
+                </div>
+            </div>
+            <div class="text-xl font-black bg-white/10 px-4 py-2 rounded-lg">$150 USD</div>
+        </div>
+    </section>
+
+    <!-- Footer / CTA -->
+    <footer class="py-16 text-center border-t border-white/5 bg-black/20">
+        <h2 class="text-3xl font-bold mb-4">Deja de gastar en pauta fría. <br><span class="text-gradient">Invierte en autoridad.</span></h2>
+        <p class="text-slate-400 mb-8 max-w-xl mx-auto">Asocia tu marca al rigor clínico y la comunidad más activa de la medicina veterinaria en español.</p>
+        
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <a href="#" class="bg-white text-darkBg font-bold py-3 px-8 rounded-full hover:bg-slate-200 transition duration-300 flex items-center">
+                <i class="fa-brands fa-whatsapp text-xl mr-2 text-emerald-600"></i> Hablemos por WhatsApp
+            </a>
+            <a href="#" class="glass-card text-white font-bold py-3 px-8 rounded-full hover:bg-white/10 transition duration-300 flex items-center">
+                <i class="fa-regular fa-envelope text-xl mr-2"></i> Enviar Correo
+            </a>
+        </div>
+        <p class="mt-12 text-slate-600 text-sm">© 2026 Medicina Veterinaria Práctica. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
